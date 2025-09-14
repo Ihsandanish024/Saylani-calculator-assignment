@@ -1,0 +1,35 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+}
+
+#container{
+    grid-column: 4;
+    grid-row: 4;
+}
+
+.btn{
+    width: 40px;
+    height:40px;
+    margin: 10px;
+    background-color: rgb(234, 152, 179);
+}
+
+#resultshowdiv{
+    width: 180px;
+    height: 100px;
+    border: 1px solid black;
+}
+
+#parent{
+    display: flex;
+    justify-content: center;
+    background-color: rgb(89, 108, 139);
+    width: 190px;
+    height: 400px;
+}
